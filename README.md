@@ -62,7 +62,7 @@ Hệ thống quản lý quy trình đăng ký, phân công hướng dẫn, phả
      .\mvnw spring-boot:run
      ```
 2. **Truy cập hệ thống:**
-   - Mở trình duyệt web và truy cập: [http://localhost:8080](http://localhost:8080)
+   - Mở trình duyệt web và truy cập: [http://localhost:8080](http://localhost:8000)
    - Trang đăng nhập sẽ tự động hiển thị.
 
 3. **Chạy kiểm thử (Automated Tests):**
